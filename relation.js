@@ -1,0 +1,8 @@
+console.log(100>1000)
+console.log(100<1000)
+console.log(100>=1000)
+console.log(100<=1000)
+console.log(100==1000)
+console.log(100!=1000)
+console.log(100===1000)
+

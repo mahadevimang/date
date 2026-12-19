@@ -1,1 +1,2 @@
-console.log("good night")
+console.log("Log in")
+console.log("javascript programs")
